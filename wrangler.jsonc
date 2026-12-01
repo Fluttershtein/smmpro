@@ -1,0 +1,19 @@
+{
+  "name": "smmpro-panel",
+  "main": "src/index.js",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "smmpro-db",
+      "database_id": "6e1f4a8c-3b2d-4f7a-9c5e-1a2b3c4d5e6f"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
